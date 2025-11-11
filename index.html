@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The NAK Agency - Digital Marketing & Brand Management</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for smooth scrolling and font */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFF7EE; /* Cream / Off-White */
+            color: #2E2E2E; /* Charcoal Text */
+        }
+        /* Style for active navigation links (for demonstration) */
+        .nav-link:hover, .nav-link.active {
+            color: #2E2E2E; /* Charcoal */
+            border-bottom: 2px solid #2E2E2E;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!--
+        ============================================================
+        1. NAVIGATION BAR
+        ============================================================
+    -->
+    <header class="sticky top-0 z-50 bg-[#2E2E2E] shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="#home" class="text-2xl font-bold text-[#F0B429] hover:text-[#A5694F] transition duration-300">
+                The NAK Agency
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-lg font-medium py-1 transition duration-300 text-white hover:text-[#F0B429]">Home</a>
+                <a href="#about" class="nav-link text-lg font-medium py-1 transition duration-300 text-white hover:text-[#F0B429]">Our Foundation</a>
+                <a href="#projects" class="nav-link text-lg font-medium py-1 transition duration-300 text-white hover:text-[#F0B429]">Case Studies</a>
+                <a href="#contact" class="nav-link text-lg font-medium py-1 transition duration-300 text-white hover:text-[#F0B429]">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="menu-button" class="md:hidden p-2 rounded-lg text-white hover:bg-[#A5694F] transition duration-300" aria-label="Toggle navigation menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Drawer (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#2E2E2E] shadow-lg border-t border-[#A5694F]">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-[#F0B429] hover:bg-[#3d3d3d] transition duration-300">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-[#F0B429] hover:bg-[#3d3d3d] transition duration-300">Our Foundation</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-[#F0B429] hover:bg-[#3d3d3d] transition duration-300">Case Studies</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-[#F0B429] hover:bg-[#3d3d3d] transition duration-300">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!--
+            ============================================================
+            2. HERO SECTION
+            ============================================================
+        -->
+        <section id="home" class="min-h-screen flex items-center bg-[#FFF7EE] py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="mb-8">
+                    <!-- Placeholder Profile Image/Avatar (Using NAK for Agency) -->
+                    <div class="mx-auto h-32 w-32 rounded-full bg-[#E5E5E5] flex items-center justify-center text-5xl font-extrabold text-[#A5694F] shadow-xl border-4 border-white">
+                        NAK
+                    </div>
+                </div>
+
+                <p class="text-xl sm:text-2xl text-[#2E2E2E] mb-2">Welcome to</p>
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-[#2E2E2E] mb-4">
+                    The NAK Agency
+                </h1>
+                <p class="text-2xl sm:text-3xl font-light text-[#F0B429] mb-8">
+                    Smart Strategy, Bold Creativity
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#projects" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-[#F0B429] hover:bg-[#2E2E2E] transition duration-300 transform hover:scale-105">
+                        View Case Studies
+                    </a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border-2 border-[#2E2E2E] text-base font-medium rounded-full text-[#2E2E2E] bg-[#FFF7EE] hover:bg-[#E5E5E5] transition duration-300 transform hover:scale-105">
+                        Start a Project
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--
+            ============================================================
+            3. ABOUT ME SECTION (Now Our Foundation)
+            ============================================================
+        -->
+        <section id="about" class="py-20 bg-[#FFF7EE]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-[#2E2E2E] mb-12 border-b-4 border-[#F0B429] inline-block pb-1">
+                    Our Foundation
+                </h2>
+
+                <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-start">
+                    <!-- Text Content: Mission and Vision -->
+                    <div class="mb-10 lg:mb-0">
+                        <h3 class="text-2xl font-semibold text-[#A5694F] mb-4">Mission & Vision</h3>
+
+                        <!-- Mission Statement -->
+                        <p class="text-lg font-medium text-[#2E2E2E] mb-1">Mission Statement</p>
+                        <p class="text-lg text-gray-700 leading-relaxed mb-6 border-l-4 border-[#A5694F] pl-3">
+                            At The NAK Agency, our mission is to help brands grow with purpose, strategy, and creativity. We combine innovative digital marketing, authentic storytelling, and strategic brand management to elevate businesses, build trust, and create lasting impact in every market we serve.
+                        </p>
+
+                        <!-- Vision Statement -->
+                        <p class="text-lg font-medium text-[#2E2E2E] mb-1">Vision Statement</p>
+                        <p class="text-lg text-gray-700 leading-relaxed border-l-4 border-[#A5694F] pl-3">
+                            To become Africa’s leading creative and strategic agency — empowering brands to stand out, connect deeply with their audiences, and thrive in a fast-evolving digital world.
+                        </p>
+
+                        <a href="#" class="mt-6 inline-flex text-[#F0B429] font-semibold hover:text-[#A5694F] transition duration-300">
+                            View Agency Profile (PDF) &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Core Values and Competencies -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-[#A5694F] mb-4">Core Values</h3>
+                        <ul class="space-y-4 mb-10 text-lg text-gray-700">
+                            <li class="flex items-start">
+                                <!-- Checkmark SVG for list styling -->
+                                <svg class="w-6 h-6 mr-3 mt-1 text-[#F0B429] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <div><span class="font-semibold text-[#2E2E2E]">Creativity with Purpose</span> — Every idea we craft is rooted in strategy and meaning.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 mt-1 text-[#F0B429] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <div><span class="font-semibold text-[#2E2E2E]">Authenticity</span> — We tell real stories that build genuine brand connections.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 mt-1 text-[#F0B429] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <div><span class="font-semibold text-[#2E2E2E]">Excellence</span> — We hold ourselves to the highest standards in every campaign, project, and partnership.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 mt-1 text-[#F0B429] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <div><span class="font-semibold text-[#2E2E2E]">Growth Mindset</span> — We embrace innovation, learning, and continuous improvement to stay ahead.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 mr-3 mt-1 text-[#F0B429] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <div><span class="font-semibold text-[#2E2E2E]">Collaboration</span> — We believe in teamwork, shared vision, and client-centered solutions.</div>
+                            </li>
+                        </ul>
+
+                        <h3 class="text-2xl font-semibold text-[#2E2E2E] mb-4">Core Competencies</h3>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                            <!-- Skill Tags (Marketing Focus) -->
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">Brand Strategy</span>
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">Digital Marketing</span>
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">SEO/SEM</span>
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">Content Strategy</span>
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">Google Analytics</span>
+                            <span class="bg-[#E5E5E5] text-[#2E2E2E] text-sm font-medium px-4 py-2 rounded-full text-center shadow-sm">Social Media Mgt.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--
+            ============================================================
+            4. PROJECTS SECTION (Now Case Studies)
+            ============================================================
+        -->
+        <section id="projects" class="py-20 bg-[#E5E5E5]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-[#2E2E2E] mb-12 border-b-4 border-[#F0B429] inline-block pb-1">
+                    Client Case Studies
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Project Card 1 (Chill Sips: Brand Activation) -->
+                    <div class="bg-[#FFF7EE] rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:shadow-2xl hover:scale-[1.02]">
+                        <!-- Placeholder Image -->
+                        <div class="h-48 bg-[#FFF7EE] flex items-center justify-center text-2xl text-[#A5694F] font-bold border-b-2 border-[#E5E5E5]">
+                            Chill Sips
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E2E2E] mb-2">Chill Sips: Strategic Brand Activation</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Developed and executed a brand activation strategy for **Chill Sips**, a B2C product, resulting in a 25% increase in market penetration in key demographics.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">B2C Marketing</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Brand Identity</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Social Strategy</span>
+                            </div>
+                            <a href="#" class="text-[#F0B429] font-medium hover:text-[#A5694F] transition duration-300">View Case Study &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 (Everythingshea: Performance Mkt.) -->
+                    <div class="bg-[#FFF7EE] rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:shadow-2xl hover:scale-[1.02]">
+                         <!-- Placeholder Image -->
+                        <div class="h-48 bg-[#FFF7EE] flex items-center justify-center text-2xl text-[#A5694F] font-bold border-b-2 border-[#E5E5E5]">
+                            Everythingshea
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E2E2E] mb-2">Everythingshea: Performance Marketing</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Managed a multi-channel digital campaign for **Everythingshea**, which cut their Cost Per Acquisition (CPA) by 18% over six months.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">E-commerce</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Google Ads</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Performance Mkt.</span>
+                            </div>
+                            <a href="#" class="text-[#F0B429] font-medium hover:text-[#A5694F] transition duration-300">View Report &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 (Norkor Essentials: Launch Strategy) -->
+                    <div class="bg-[#FFF7EE] rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:shadow-2xl hover:scale-[1.02]">
+                         <!-- Placeholder Image -->
+                        <div class="h-48 bg-[#FFF7EE] flex items-center justify-center text-2xl text-[#A5694F] font-bold border-b-2 border-[#E5E5E5]">
+                            Norkor Essentials
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-[#2E2E2E] mb-2">Norkor Essentials: Pre-Launch Strategy & SEO</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Currently collaborating with **Norkor Essentials** to develop the foundational SEO and organic content strategy required to double their website traffic post-launch.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Launch Strategy</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">Content Audit</span>
+                                <span class="text-xs font-semibold px-2 py-1 rounded bg-gray-200 text-gray-700">SEO Setup</span>
+                            </div>
+                            <a href="#" class="text-[#F0B429] font-medium hover:text-[#A5694F] transition duration-300">View Audit &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!--
+            ============================================================
+            5. CONTACT SECTION
+            ============================================================
+        -->
+        <section id="contact" class="py-20 bg-[#FFF7EE]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-[#2E2E2E] mb-12 border-b-4 border-[#F0B429] inline-block pb-1">
+                    Get In Touch
+                </h2>
+
+                <div class="max-w-3xl mx-auto">
+                    <p class="text-center text-lg text-gray-700 mb-8">
+                        Ready to launch your next campaign or define your brand's voice? Contact **The NAK Agency** today to discuss your project needs.
+                    </p>
+
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-[#F0B429] focus:border-[#F0B429] transition duration-200" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-[#F0B429] focus:border-[#F0B429] transition duration-200" placeholder="you@example.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-[#F0B429] focus:border-[#F0B429] transition duration-200" placeholder="How can The NAK Agency help you?"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-lg text-lg font-medium text-white bg-[#F0B429] hover:bg-[#A5694F] transition duration-300 transform hover:scale-[1.01]">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Social Icons -->
+                    <div class="mt-10 pt-6 border-t border-gray-300 flex justify-center space-x-6">
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-400 hover:text-[#F0B429] transition duration-300 transform hover:scale-110">
+                            <!-- LinkedIn Icon SVG (Simplified) -->
+                            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.235-4 0v5.604h-3v-11h3v1.765c1.395-2.535 6-2.424 6 2.535v6.7zm-2-9.268h-1"></path></svg>
+                        </a>
+                        <!-- GitHub -->
+                        <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-400 hover:text-[#F0B429] transition duration-300 transform hover:scale-110">
+                            <!-- GitHub Icon SVG (Simplified) -->
+                            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.372 0 0 5.372 0 12c0 5.303 3.438 9.8 8.207 11.387.6.11.82-.26.82-.577 0-.28-.01-1.017-.015-2.004-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.332-1.754-1.332-1.754-1.09-.745.083-.73.083-.73 1.205.085 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.303 3.493.993.108-.775.419-1.303.762-1.602-2.67-.3-5.464-1.335-5.464-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.118-3.176 0 0 1.008-.323 3.301 1.23.957-.266 1.983-.4 3.003-.404 1.02.004 2.046.138 3.003.404 2.292-1.553 3.3-1.23 3.3-1.23.655 1.653.243 2.873.12 3.176.77.84 1.234 1.91 1.234 3.22 0 4.607-2.798 5.626-5.474 5.925.43.37.817 1.103.817 2.223 0 1.604-.015 2.896-.015 3.29 0 .318.22.69.825.575C20.565 21.8 24 17.306 24 12c0-6.628-5.372-12-12-12z"></path></svg>
+                        </a>
+                        <!-- Twitter/X -->
+                        <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="text-gray-400 hover:text-[#F0B429] transition duration-300 transform hover:scale-110">
+                            <!-- Twitter Icon SVG (Simplified) -->
+                            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.576 2.164-2.722-.951.564-2.005.974-3.127 1.195-.89-.955-2.16-1.55-3.57-1.55-2.712 0-4.92 2.21-4.92 4.92 0 .385.044.755.127 1.11C7.68 8.165 4.013 6.13 1.64 3.16c-.42.72-.662 1.56-.662 2.45 0 1.705.87 3.21 2.193 4.097-.803-.025-1.565-.246-2.228-.614v.06c0 2.394 1.7 4.38 3.952 4.83-.414.115-.85.176-1.29.176-.316 0-.623-.03-.92-.088.63 1.95 2.443 3.37 4.6 3.41-1.68 1.32-3.81 2.11-6.12 2.11-.4 0-.795-.02-1.18-.073 2.17 1.393 4.768 2.213 7.547 2.213 9.05 0 14-7.498 14-14 0-.213-.004-.425-.015-.636.96-.687 1.794-1.536 2.457-2.505z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--
+        ============================================================
+        6. FOOTER
+        ============================================================
+    -->
+    <footer class="bg-[#2E2E2E] text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            &copy; 2024 The NAK Agency. All rights reserved. Built with <span class="text-[#FF7F50]">&hearts;</span> and Tailwind CSS.
+        </div>
+    </footer>
+
+    <!--
+        ============================================================
+        7. JAVASCRIPT FOR MOBILE MENU
+        ============================================================
+    -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('#mobile-menu a');
+
+            // 1. Toggle mobile menu visibility
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 2. Hide mobile menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. Simple smooth scroll (in case CSS scroll-behavior is not supported)
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    // Only prevent default if it's not a hashlink to another section
+                    if (this.getAttribute('href').length > 1) {
+                         // Fallback for older browsers
+                        const target = document.querySelector(this.getAttribute('href'));
+                        if (target && !('scrollBehavior' in document.documentElement.style)) {
+                            e.preventDefault();
+                            target.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }
+                });
+            });
+
+            // 4. Highlight active navigation link (optional)
+            const sections = document.querySelectorAll('section');
+            const desktopNavLinks = document.querySelectorAll('.nav-link');
+
+            const options = {
+                root: null,
+                rootMargin: "0px",
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const currentId = entry.target.id;
+
+                        desktopNavLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${currentId}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, options);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
